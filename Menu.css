@@ -1,0 +1,28 @@
+
+html {
+    scroll-behavior: smooth;
+    }
+.fade-in {
+    animation: fadeIn 2s ease-in-out;
+    }
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+    }
+    
+#topBtn {
+      display: none;
+      position: fixed;
+      bottom: 25px;
+      right: 25px;
+      background-color: #99744a;
+      color: #fff;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 50%;
+      cursor: pointer;
+      box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    }  
+#topBtn:hover {
+      background-color: #414a37;
+    }
